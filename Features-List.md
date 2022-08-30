@@ -13,5 +13,5 @@
 # Future implementation 1: Search
 * users can search for businesses based on name and location
 
-#Future implementation 2: AWS upload for images
+# Future implementation 2: AWS upload for images
 * users can upload images straight from their computers whether for the business or the review
