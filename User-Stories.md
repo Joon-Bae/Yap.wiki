@@ -92,7 +92,7 @@
 
 ### Update Review
 
-* As the creator of the review, I want to be able to edit the details of my review using an Edit button associated with the review.
+* As the creator of the review, I want to be able to edit the details of my review using an Edit button at the top of the page for the business.
   * When I'm on the `/businesses/:id` page:
     * I can click "Edit" to edit my review.
       
