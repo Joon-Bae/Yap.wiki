@@ -1,1 +1,1 @@
-Welcome to the NeedHelp wiki!
+Welcome to the Yap wiki!
