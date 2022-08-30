@@ -83,7 +83,7 @@
 * As a logged in user, I want to be able to view all the reviews that I posted.
   * When I'm on the `/users/:id/reviews` page:
     * I can view all of the reviews that I have made.
-      * So that I can keep track of the reviews I made.
+      * So that I can keep track of the my reviews.
 
 * As a logged in user, I want to be able to view all of the reviews on a business .
   * When I'm on the `/businesses/:id` page:
