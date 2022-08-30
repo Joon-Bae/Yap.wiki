@@ -10,8 +10,14 @@
 * The user who posted the comment can delete their comment.
 * Users can view the reviews left by others
 
-# Future implementation 1: Search
-* users can search for businesses based on name and location
+# Future implementation 1: useful/funny/cool button
+* users can determine if a review is useful/funny/cool using buttons that appear under each review.
 
-# Future implementation 2: AWS upload for images
-* users can upload images straight from their computers whether for the business or the review
+# Future implementation 2: follow
+* users can follow and unfollow other users.
+
+# Future bonus feature 1: search
+* users can search a business using name or location.
+
+# Future bonus feature 2: AWS upload
+* users can upload images straight from their computers.
