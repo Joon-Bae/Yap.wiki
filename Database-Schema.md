@@ -1,2 +1,3 @@
 # Database Schema
-![needhelp-schema](https://user-images.githubusercontent.com/94085979/187494381-181c6d1d-e9cd-4ac6-8f14-a677a81a2924.png)
+
+![database schema](https://user-images.githubusercontent.com/94085979/189623139-2fb76b3d-7995-474a-a4bd-4941a12140c3.png)
