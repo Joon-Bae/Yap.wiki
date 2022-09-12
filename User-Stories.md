@@ -47,11 +47,6 @@
       * So that I can market my business.
 
 ### View Business
-* As a logged in user, I want to be able to view all the businesses that I have posted.
-  * When I'm on the `/users/:id/businesses` page:
-    * I can view all of my business in one location.
-      * So that I can keep track of my businesses.
-
 * As a logged in user, I want to be able to view a specific business and its details .
   * When I'm on the `/businesses/:id` page:
     * I can view the details of that particular business.
@@ -80,11 +75,6 @@
       * So that I can leave a review of my experience.
 
 ### View Reviews
-* As a logged in user, I want to be able to view all the reviews that I posted.
-  * When I'm on the `/users/:id/reviews` page:
-    * I can view all of the reviews that I have made.
-      * So that I can keep track of the my reviews.
-
 * As a logged in user, I want to be able to view all of the reviews on a business .
   * When I'm on the `/businesses/:id` page:
     * I can view the reviews of that particular business.
