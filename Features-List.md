@@ -2,12 +2,12 @@
 * Authenticated users can create the page for their business.
 * The business owner can edit the business information.
 * The business owner can delete their business.
-* The business can view the details of their business.
+* The business owner and other users can view the business details.
 
 # Reviews 
 * Authenticated users can post reviews on businesses.
-* The user who posted the comment can edit their comment.
-* The user who posted the comment can delete their comment.
+* The user who posted the review can edit their review.
+* The user who posted the review can delete their review.
 * Users can view the reviews left by others
 
 # Future implementation 1: useful/funny/cool button
